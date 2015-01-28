@@ -1,0 +1,6 @@
+Input Processing
+================
+
+The Console does its processing using a [Stage](http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/Stage.html). When a Console is instantiated, it first checks whether there is currently an [InputProcessor](http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/InputProcessor.html) set. If there is, the console creates an [InputMultiplexer](http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/InputMultiplexer.html) to which it adds its Stage and then the original InputProcessor. If there is no InputProcessor, it makes its Stage the default.
+
+This means that you **cannot** change the InputProcessor while a live Console exists (unless your experienced enough to handle this). To return the default InputProcessor to its original state, before the Console was instantiated, simply call `console.dispose()` (note that this will cause the Console to become unusable and you will have to create another one to be able to use a Console).
