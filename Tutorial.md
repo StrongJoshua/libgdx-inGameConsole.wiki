@@ -80,3 +80,8 @@ The former of the two simply calls the latter with the default LogLevel. LogLeve
 You can also print the logs to a file either from within the console itself or from within your code:
 
 `console.printLogToFile(localPath) //you can also pass a FileHandle object`
+
+#### Disposing
+Make sure to dispose of the console when you are finished using it (usually when the app is closed). To do so, call:
+
+`console.dispose();`
