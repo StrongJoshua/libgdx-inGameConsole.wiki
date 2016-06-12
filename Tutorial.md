@@ -9,7 +9,7 @@ This guide will concisely explain how to use the Console so that you can get rig
 ## Creating the Console
 Creating a console for your game could not get any simpler! All you have to do is instantiate a Console object:
 
-`Console console = new Console();`
+`Console console = new GUIConsole();`
 
 Then add a CommandExecutor to it:
 
