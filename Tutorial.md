@@ -1,4 +1,4 @@
-#LibGdx In-Game Console Tutorial
+# LibGdx In-Game Console Tutorial
 This guide will concisely explain how to use the Console so that you can get right into the swift development environment that the Console provides.
 
 **Notes**  
