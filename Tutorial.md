@@ -47,11 +47,11 @@ Using the console is almost as simple as creating it! Built-in Javadoc descripti
 #### Changing the Key
 To change the key that opens the Console call:
 
-`console.setKeyID(Input.Keys.someKey);`
+`console.setDisplayKeyID(Input.Keys.someKey);`
 
 You can also get the current key ID with:
 
-`console.getKeyID();`
+`console.getDisplayKeyID();`
 
 #### Disabling the Console
 Say you have a settings menu in your game where you would like to have a setting the enables/disables the console or you just want to disabled the console when distributing your application to clients. To do so just call:
